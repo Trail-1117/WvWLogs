@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261114-210031-7xt2",
+      "title": "Riddle Returns",
+      "commanders": [
+        "Riddle Returns"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2026-11-14T13:00:31.000Z",
+      "dateEnd": "2026-11-14T14:08:51.191Z",
+      "dateLabel": "11/14/2026, 9:00:31 PM - 11/14/2026, 10:08:51 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261114-210031-7xt2",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 29,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 41
+      }
+    },
+    {
       "id": "20261114-105351-3v3o",
       "title": "Reven The Big Show",
       "commanders": [
