@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261116-090609-nr03",
+      "title": "Lightspeed Jack",
+      "commanders": [
+        "Lightspeed Jack"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-11-16T01:06:09.000Z",
+      "dateEnd": "2026-11-16T02:06:44.119Z",
+      "dateLabel": "11/16/2026, 9:06:09 AM - 11/16/2026, 10:06:44 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261116-090609-nr03",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 26,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 35,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261114-210031-7xt2",
       "title": "Riddle Returns",
       "commanders": [
