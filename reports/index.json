@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261118-090649-iyeo",
+      "title": "Lightspeed Jack",
+      "commanders": [
+        "Lightspeed Jack"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-11-18T01:06:49.000Z",
+      "dateEnd": "2026-11-18T02:19:41.711Z",
+      "dateLabel": "11/18/2026, 9:06:49 AM - 11/18/2026, 10:19:41 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261118-090649-iyeo",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 42,
+        "avgEnemySize": 47
+      }
+    },
+    {
       "id": "20261116-090609-nr03",
       "title": "Lightspeed Jack",
       "commanders": [
