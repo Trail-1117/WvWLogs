@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261126-103423-vefp",
+      "title": "Tilted Illusion",
+      "commanders": [
+        "Tilted Illusion"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-11-26T02:34:23.000Z",
+      "dateEnd": "2026-11-26T03:19:01.984Z",
+      "dateLabel": "11/26/2026, 10:34:23 AM - 11/26/2026, 11:19:01 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261126-103423-vefp",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 23,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 3,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 55
+      }
+    },
+    {
       "id": "20261118-090649-iyeo",
       "title": "Lightspeed Jack",
       "commanders": [
