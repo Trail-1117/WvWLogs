@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-220423-tovp",
+      "title": "Riddle Unleashed",
+      "commanders": [
+        "Riddle Unleashed"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2026-11-28T14:04:23.000Z",
+      "dateEnd": "2026-11-28T14:57:50.463Z",
+      "dateLabel": "11/28/2026, 10:04:23 PM - 11/28/2026, 10:57:50 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261128-220423-tovp",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 29,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 33
+      }
+    },
+    {
       "id": "20261126-103423-vefp",
       "title": "Tilted Illusion",
       "commanders": [
