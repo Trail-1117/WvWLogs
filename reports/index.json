@@ -9,6 +9,33 @@
   },
   "entries": [
     {
+      "id": "20261201-094257-fhg3",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-12-01T01:42:57.000Z",
+      "dateEnd": "2026-12-01T03:06:45.150Z",
+      "dateLabel": "12/1/2026, 9:42:57 AM - 12/1/2026, 11:06:45 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261201-094257-fhg3",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 38,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 37
+      }
+    },
+    {
       "id": "20261128-220423-tovp",
       "title": "Riddle Unleashed",
       "commanders": [
