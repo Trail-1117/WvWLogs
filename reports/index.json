@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.2"
+    "version": "3.34.0"
   },
   "entries": [
+    {
+      "id": "20261206-100723-235w",
+      "title": "Stay Stacked",
+      "commanders": [
+        "Stay Stacked"
+      ],
+      "guild": {
+        "id": "59A0991E-B6D1-E411-A8E7-AC162DAE5A05",
+        "name": "Dead Game So",
+        "tag": "WHAT"
+      },
+      "dateStart": "2026-12-06T02:07:23.000Z",
+      "dateEnd": "2026-12-06T03:50:01.247Z",
+      "dateLabel": "12/6/2026, 10:07:23 AM - 12/6/2026, 11:50:01 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261206-100723-235w",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 13,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 67
+      }
+    },
     {
       "id": "20261203-181258-nhwg",
       "title": "Unknown Commander",
