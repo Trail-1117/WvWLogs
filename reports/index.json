@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.34.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261207-213929-n9sd",
+      "title": "Sfeeë",
+      "commanders": [
+        "Sfeeë"
+      ],
+      "guild": {
+        "id": "551CDE6F-3FEC-4F9B-8C17-9223526A8827",
+        "name": "Fk Pushing",
+        "tag": "Ge"
+      },
+      "dateStart": "2026-12-07T13:39:29.000Z",
+      "dateEnd": "2026-12-07T15:22:00.483Z",
+      "dateLabel": "12/7/2026, 9:39:29 PM - 12/7/2026, 11:22:00 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261207-213929-n9sd",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 17,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 34,
+        "avgEnemySize": 69
+      }
+    },
     {
       "id": "20261206-100723-235w",
       "title": "Stay Stacked",
