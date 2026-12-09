@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261209-101147-aohj",
+      "title": "Öptussy",
+      "commanders": [
+        "Öptussy"
+      ],
+      "guild": {
+        "id": "709C15CD-4EE5-F111-BB22-12396678E461",
+        "name": "Outnumbered Again",
+        "tag": "oof"
+      },
+      "dateStart": "2026-12-09T02:11:47.000Z",
+      "dateEnd": "2026-12-09T03:22:12.653Z",
+      "dateLabel": "12/9/2026, 10:11:47 AM - 12/9/2026, 11:22:12 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261209-101147-aohj",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0.6190476190476191,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 13,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 57
+      }
+    },
+    {
       "id": "20261207-213929-n9sd",
       "title": "Sfeeë",
       "commanders": [
