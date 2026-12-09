@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261209-210037-djxh",
+      "title": "Riddle Unleashed",
+      "commanders": [
+        "Riddle Unleashed"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2026-12-09T13:00:37.000Z",
+      "dateEnd": "2026-12-09T14:38:01.753Z",
+      "dateLabel": "12/9/2026, 9:00:37 PM - 12/9/2026, 10:38:01 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261209-210037-djxh",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 62
+      }
+    },
+    {
       "id": "20261209-101147-aohj",
       "title": "Öptussy",
       "commanders": [
