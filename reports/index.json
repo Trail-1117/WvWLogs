@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261210-110408-a04d",
+      "title": "Stay Smol",
+      "commanders": [
+        "Stay Smol"
+      ],
+      "guild": {
+        "id": "59A0991E-B6D1-E411-A8E7-AC162DAE5A05",
+        "name": "Dead Game So",
+        "tag": "WHAT"
+      },
+      "dateStart": "2026-12-10T03:04:08.000Z",
+      "dateEnd": "2026-12-10T04:07:14.066Z",
+      "dateLabel": "12/10/2026, 11:04:08 AM - 12/10/2026, 12:07:14 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261210-110408-a04d",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0.2857142857142857,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 6,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 69
+      }
+    },
+    {
       "id": "20261209-210037-djxh",
       "title": "Riddle Unleashed",
       "commanders": [
