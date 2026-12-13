@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261213-171937-lld7",
+      "title": "Leo Alistair",
+      "commanders": [
+        "Leo Alistair"
+      ],
+      "guild": {
+        "id": "149BDE3E-32A2-EA11-81AA-A77AA130EAB8",
+        "name": "Resistànce",
+        "tag": "RE"
+      },
+      "dateStart": "2026-12-13T09:19:37.000Z",
+      "dateEnd": "2026-12-13T09:39:04.233Z",
+      "dateLabel": "12/13/2026, 5:19:37 PM - 12/13/2026, 5:39:04 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261213-171937-lld7",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 30
+      }
+    },
+    {
       "id": "20261212-210500-gvoh",
       "title": "Sêxy Riddle",
       "commanders": [
