@@ -9,6 +9,51 @@
   },
   "entries": [
     {
+      "id": "20261214-102241-spdf",
+      "title": "Ebt Baby, Öptussy",
+      "commanders": [
+        "Ebt Baby",
+        "Öptussy"
+      ],
+      "guild": {
+        "id": "B11B0F4A-D5F6-E511-80D4-E4115BE8E905",
+        "name": "Kindà Disruptive",
+        "tag": "kD"
+      },
+      "dateStart": "2026-12-14T02:22:41.000Z",
+      "dateEnd": "2026-12-14T03:47:54.988Z",
+      "dateLabel": "12/14/2026, 10:22:41 AM - 12/14/2026, 11:47:54 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261214-102241-spdf",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0.8421052631578947,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 10,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 5,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 3,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261213-175239-vlz7",
       "title": "Leo Alistair",
       "commanders": [
