@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261215-110651-ujau",
+      "title": "Öptussy",
+      "commanders": [
+        "Öptussy"
+      ],
+      "guild": {
+        "id": "B11B0F4A-D5F6-E511-80D4-E4115BE8E905",
+        "name": "Kindà Disruptive",
+        "tag": "kD"
+      },
+      "dateStart": "2026-12-15T03:06:51.000Z",
+      "dateEnd": "2026-12-15T03:54:27.481Z",
+      "dateLabel": "12/15/2026, 11:06:51 AM - 12/15/2026, 11:54:27 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261215-110651-ujau",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 17,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 9,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 41
+      }
+    },
+    {
       "id": "20261214-102241-spdf",
       "title": "Ebt Baby, Öptussy",
       "commanders": [
