@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261215-180310-dn3b",
+      "title": "Leo Alistair",
+      "commanders": [
+        "Leo Alistair"
+      ],
+      "guild": {
+        "id": "149BDE3E-32A2-EA11-81AA-A77AA130EAB8",
+        "name": "Resistànce",
+        "tag": "RE"
+      },
+      "dateStart": "2026-12-15T10:03:10.000Z",
+      "dateEnd": "2026-12-15T11:04:11.894Z",
+      "dateLabel": "12/15/2026, 6:03:10 PM - 12/15/2026, 7:04:11 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261215-180310-dn3b",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0.5454545454545454,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 12,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261215-110651-ujau",
       "title": "Öptussy",
       "commanders": [
