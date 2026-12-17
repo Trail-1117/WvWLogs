@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-174549-i8ua",
+      "title": "Leo Alistair",
+      "commanders": [
+        "Leo Alistair"
+      ],
+      "guild": {
+        "id": "149BDE3E-32A2-EA11-81AA-A77AA130EAB8",
+        "name": "Resistànce",
+        "tag": "RE"
+      },
+      "dateStart": "2026-12-17T09:45:49.000Z",
+      "dateEnd": "2026-12-17T10:46:52.990Z",
+      "dateLabel": "12/17/2026, 5:45:49 PM - 12/17/2026, 6:46:52 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261217-174549-i8ua",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 15,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261217-110415-f9ec",
       "title": "Stay Smol",
       "commanders": [
