@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261218-095727-1bqq",
+      "title": "Thotty Dotty, Whip It Good",
+      "commanders": [
+        "Thotty Dotty",
+        "Whip It Good"
+      ],
+      "guild": {
+        "id": "8E89A13C-BC41-4512-8C98-50DFC72AEDEF",
+        "name": "Stromgarde",
+        "tag": "STRM"
+      },
+      "dateStart": "2026-12-18T01:57:27.000Z",
+      "dateEnd": "2026-12-18T02:50:23.206Z",
+      "dateLabel": "12/18/2026, 9:57:27 AM - 12/18/2026, 10:50:23 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261218-095727-1bqq",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 5,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 1,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 12,
+        "avgEnemySize": 64
+      }
+    },
+    {
       "id": "20261217-174549-i8ua",
       "title": "Leo Alistair",
       "commanders": [
