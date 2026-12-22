@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261222-100151-glv3",
+      "title": "Alleria Highmore, Oshirue",
+      "commanders": [
+        "Alleria Highmore",
+        "Oshirue"
+      ],
+      "guild": {
+        "id": "39B7E489-AABA-4938-8651-3C8471A2C83D",
+        "name": "Archangels Haven",
+        "tag": "HALO"
+      },
+      "dateStart": "2026-12-22T02:01:51.000Z",
+      "dateEnd": "2026-12-22T02:40:29.846Z",
+      "dateLabel": "12/22/2026, 10:01:51 AM - 12/22/2026, 10:40:29 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261222-100151-glv3",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 37,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 9,
+        "avgEnemySize": 46
+      }
+    },
+    {
       "id": "20261221-090522-ki5t",
       "title": "Lightspeed Jack",
       "commanders": [
