@@ -9,6 +9,46 @@
   },
   "entries": [
     {
+      "id": "20261228-102019-4lyb",
+      "title": "Öptussy, Oshirue",
+      "commanders": [
+        "Öptussy",
+        "Oshirue"
+      ],
+      "guild": {
+        "id": "709C15CD-4EE5-F111-BB22-12396678E461",
+        "name": "Outnumbered Again",
+        "tag": "oof"
+      },
+      "dateStart": "2026-12-28T02:20:19.000Z",
+      "dateEnd": "2026-12-28T03:27:31.114Z",
+      "dateLabel": "12/28/2026, 10:20:19 AM - 12/28/2026, 11:27:31 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261228-102019-4lyb",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0.29411764705882354,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 7,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 3,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 61
+      }
+    },
+    {
       "id": "20261226-104714-u40k",
       "title": "Oshirue",
       "commanders": [
