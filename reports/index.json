@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261229-102549-ihkr",
+      "title": "Ebt Baby",
+      "commanders": [
+        "Ebt Baby"
+      ],
+      "guild": {
+        "id": "2A73D31D-7708-422C-BD46-9E8C868F4854",
+        "name": "Cat Biscuits",
+        "tag": "CAT"
+      },
+      "dateStart": "2026-12-29T02:25:49.000Z",
+      "dateEnd": "2026-12-29T04:20:15.307Z",
+      "dateLabel": "12/29/2026, 10:25:49 AM - 12/29/2026, 12:20:15 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261229-102549-ihkr",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 55
+      }
+    },
+    {
       "id": "20261228-102019-4lyb",
       "title": "Öptussy, Oshirue",
       "commanders": [
