@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261230-103020-98us",
+      "title": "Öptussy",
+      "commanders": [
+        "Öptussy"
+      ],
+      "guild": {
+        "id": "44E4F9E6-2F4A-EF11-8465-02315AB41281",
+        "name": "We Only Spike Once",
+        "tag": "WOSO"
+      },
+      "dateStart": "2026-12-30T02:30:20.000Z",
+      "dateEnd": "2026-12-30T03:37:43.200Z",
+      "dateLabel": "12/30/2026, 10:30:20 AM - 12/30/2026, 11:37:43 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261230-103020-98us",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0.6842105263157895,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 13,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 42
+      }
+    },
     {
       "id": "20261229-102549-ihkr",
       "title": "Ebt Baby",
