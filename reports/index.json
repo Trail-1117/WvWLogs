@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.1"
+    "version": "3.38.0"
   },
   "entries": [
+    {
+      "id": "20261231-102927-qcys",
+      "title": "Stay Stacked",
+      "commanders": [
+        "Stay Stacked"
+      ],
+      "guild": {
+        "id": "59A0991E-B6D1-E411-A8E7-AC162DAE5A05",
+        "name": "Dead Game So",
+        "tag": "WHAT"
+      },
+      "dateStart": "2026-12-31T02:29:27.000Z",
+      "dateEnd": "2026-12-31T03:45:09.997Z",
+      "dateLabel": "12/31/2026, 10:29:27 AM - 12/31/2026, 11:45:09 AM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20261231-102927-qcys",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0.08333333333333333,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 11,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 60
+      }
+    },
     {
       "id": "20261230-103020-98us",
       "title": "Öptussy",
