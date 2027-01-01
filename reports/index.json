@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20270101-110011-hk5g",
+      "title": "Ebt Baby, Fossil Fuels",
+      "commanders": [
+        "Ebt Baby",
+        "Fossil Fuels"
+      ],
+      "guild": {
+        "id": "334F4B61-8C05-F211-BB22-12396678E461",
+        "name": "Need A Map Que To Because Ur",
+        "tag": "Bad"
+      },
+      "dateStart": "2027-01-01T03:00:11.000Z",
+      "dateEnd": "2027-01-01T04:18:18.605Z",
+      "dateLabel": "1/1/2027, 11:00:11 AM - 1/1/2027, 12:18:18 PM",
+      "url": "https://trail-1117.github.io/WvWLogs/?report=20270101-110011-hk5g",
+      "publishedBy": "Trail-1117",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 66
+      }
+    },
+    {
       "id": "20261231-102927-qcys",
       "title": "Stay Stacked",
       "commanders": [
